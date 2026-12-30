@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="세종 새롬동 학원 중심가에 위치한 영어학원 입니다. 초4 부터 고2까지 세종시 학생들의 영어를 책임지고 최선을 다해 지도 합니다.">
+  <meta name="keywords" content="세종시영어학원,문법독해,새롬동영어학원,스피킹,영작,초등영어,중고등영어,내신, 수능영어">
+  <title>코어영독 인강&amp;자료실 — 코어영독 학원</title>
+  <script>if (localStorage.getItem('coreyoungdok-theme') === 'dark') document.documentElement.classList.add('dark');</script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+    rel="stylesheet">
+  
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body
+  class="bg-[var(--surface)] dark:bg-[var(--dark-surface)] text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)] font-body antialiased transition-colors duration-[150ms]">
+
+  <!-- Sticky Top Navigation -->
+  <header
+    class="sticky top-0 z-40 bg-[var(--surface)] dark:bg-[var(--dark-surface)] border-b border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] transition-colors duration-[150ms]">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex items-center shrink-0 rounded-[16px] transition-colors duration-[150ms]">
+        <img src="header_logo.png" alt="코어영독:세종시 초·중·고 영어 전문" class="h-9 w-auto object-contain dark:hidden">
+        <img src="header_logo_dr.png" alt="" aria-hidden="true" class="hidden h-9 w-auto object-contain dark:block">
+      </a>
+
+      <nav aria-label="주요 메뉴" class="hidden lg:flex items-center gap-8">
+        <a href="index.html#curriculum"
+          class="text-label-lg text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)] hover:text-blue-600 dark:hover:text-[color:var(--dark-primary)] transition-colors duration-[150ms]">
+          <span data-design-text-token="label-lg">초·중·고 커리큘럼</span>
+        </a>
+        <a href="index.html#online-hub"
+          class="text-label-lg text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] transition-colors duration-[150ms]">
+          <span data-design-text-token="label-lg">ONline Class &amp; 자료실</span>
+        </a>
+        <a href="https://blog.naver.com/apsunenglish" target="_blank" rel="noopener noreferrer"
+          class="text-label-lg text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)] hover:text-blue-600 dark:hover:text-[color:var(--dark-primary)] transition-colors duration-[150ms]">
+          <span data-design-text-token="label-lg">공식블로그</span>
+        </a>
+        <a href="index.html#location"
+          class="text-label-lg text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)] hover:text-blue-600 dark:hover:text-[color:var(--dark-primary)] transition-colors duration-[150ms]">
+          <span data-design-text-token="label-lg">오시는 길</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="라이트/다크 모드 전환"
+          class="inline-flex items-center p-1 rounded-full bg-[var(--surface-container-low)] dark:bg-[var(--dark-surface-container)] border border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] transition-colors duration-[150ms]">
+          <span id="theme-opt-light"
+            class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-label-md bg-[var(--primary)] text-[color:var(--on-primary)] shadow-sm transition-all duration-[150ms]">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">light_mode</span>
+            <span class="hidden sm:inline">라이트</span>
+          </span>
+          <span id="theme-opt-dark"
+            class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-label-md text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)] transition-all duration-[150ms]">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">dark_mode</span>
+            <span class="hidden sm:inline">다크</span>
+          </span>
+        </button>
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button"
+          data-component-variant="icon" type="button" aria-label="메뉴 열기" aria-expanded="false"
+          class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-[var(--surface-container-low)] dark:bg-[var(--dark-surface-container)] text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)] hover:bg-[var(--surface-container-high)] dark:hover:bg-[var(--dark-surface-container-high)] transition-colors duration-[150ms]">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" hidden
+      class="lg:hidden border-t border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] bg-[var(--surface-container-low)] dark:bg-[var(--dark-surface-container-low)] px-6 py-4">
+      <nav aria-label="모바일 메뉴" class="flex flex-col gap-4">
+        <a href="index.html#curriculum" class="text-label-lg text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)] py-1">초·중·고
+          커리큘럼</a>
+        <a href="index.html#online-hub" class="text-label-lg text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] py-1">ONline
+          Class &amp; 자료실</a>
+        <a href="https://blog.naver.com/apsunenglish" target="_blank" rel="noopener noreferrer"
+          class="text-label-lg text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)] py-1">공식블로그</a>
+        <a href="index.html#location" class="text-label-lg text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)] py-1">오시는
+          길</a>
+        <a href="https://form.naver.com/response/yrvsB6ebU19z7e8Lw2xhbA" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[var(--primary)] dark:bg-[var(--dark-primary)] text-[color:var(--on-primary)] dark:text-[color:var(--dark-on-primary)] text-label-lg w-full">
+          테스트 &amp; 상담신청
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Subpage Header -->
+    <section
+      class="bg-[var(--surface-container-low)] dark:bg-[var(--dark-surface-container-low)] border-b border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] py-12 transition-colors duration-[150ms]">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <nav aria-label="현재 위치"
+            class="flex items-center gap-1 text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)]">
+            <a href="index.html" class="hover:text-[color:var(--primary)] dark:hover:text-[color:var(--dark-primary)]">홈</a>
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+            <span class="text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] font-label">코어영독 인강&amp;자료실</span>
+          </nav>
+
+          <div class="flex flex-wrap items-center gap-1">
+            <a href="library.html"
+              class="px-3.5 py-1.5 rounded-full text-label-md bg-[var(--primary)] dark:bg-[var(--dark-primary)] text-[color:var(--on-primary)] dark:text-[color:var(--dark-on-primary)]">코어영독
+              인강&amp;자료실</a>
+            <a href="youtube.html"
+              class="px-3.5 py-1.5 rounded-full text-label-md bg-[var(--surface-container-lowest)] dark:bg-[var(--dark-surface-container)] border border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)] hover:text-[color:var(--primary)] dark:hover:text-[color:var(--dark-primary)]">유튜브
+              자료실</a>
+            <a href="teacher.html"
+              class="px-3.5 py-1.5 rounded-full text-label-md bg-[var(--surface-container-lowest)] dark:bg-[var(--dark-surface-container)] border border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)] hover:text-[color:var(--primary)] dark:hover:text-[color:var(--dark-primary)]">선생님
+              자료실</a>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-1 pt-1">
+          <span data-design-text-token="label-md" class="text-label-md text-[color:var(--primary)] dark:text-[color:var(--dark-primary)]">ONLINE
+            CLASS &amp; ARCHIVE</span>
+          <h1 data-design-text-token="headline-lg"
+            class="font-headline text-headline-lg text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)]">
+            코어영독 인강&amp;자료실
+          </h1>
+          <p data-design-text-token="body-md"
+            class="text-body-md text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)]">
+            결석 보충, 문법 특강, 수능·내신 인강 및 듣기·학습 자료실 구글 드라이브로 바로 이동할 수 있습니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resource Links Grid -->
+    <section class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- 1. 문법 특강 -->
+        <a href="https://drive.google.com/drive/folders/1YZFbQF4Yd-5-hIfugyM2Qw3cC1rG6SMP?usp=share_link"
+          target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card"
+          data-component-variant="interactive"
+          class="group bg-[var(--surface-blue)] dark:bg-[var(--dark-surface-container)] border border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] rounded-[16px] p-6 flex items-center justify-between gap-4 hover:border-[color:var(--primary)] dark:hover:border-[color:var(--dark-primary)] hover:bg-[var(--surface-container-low)] dark:hover:bg-[var(--dark-surface-container-high)] transition-colors duration-[150ms]">
+          <div class="flex items-center gap-4">
+            <span
+              class="inline-flex items-center justify-center w-12 h-12 rounded-[16px] bg-[var(--surface-container-lowest)] dark:bg-[var(--dark-surface-container-high)] text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu_book</span>
+            </span>
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-md"
+                class="font-headline text-title-md text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)]">문법 특강</h2>
+              <p data-design-text-token="body-sm"
+                class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)]">핵심 문법 특강 영상 및 자료 폴더
+              </p>
+            </div>
+          </div>
+          <span
+            class="material-symbols-outlined text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] group-hover:translate-x-1 transition-transform duration-[150ms] shrink-0"
+            aria-hidden="true">open_in_new</span>
+        </a>
+
+        <!-- 2. 앞선 중등 인강 -->
+        <a href="https://drive.google.com/open?id=1QCYz6X0jKclMmwl2VZu7rz3_TWKt8Tcy" target="_blank"
+          rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card"
+          data-component-variant="interactive"
+          class="group bg-[var(--surface-blue)] dark:bg-[var(--dark-surface-container)] border border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] rounded-[16px] p-6 flex items-center justify-between gap-4 hover:border-[color:var(--primary)] dark:hover:border-[color:var(--dark-primary)] hover:bg-[var(--surface-container-low)] dark:hover:bg-[var(--dark-surface-container-high)] transition-colors duration-[150ms]">
+          <div class="flex items-center gap-4">
+            <span
+              class="inline-flex items-center justify-center w-12 h-12 rounded-[16px] bg-[var(--surface-container-lowest)] dark:bg-[var(--dark-surface-container-high)] text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">play_lesson</span>
+            </span>
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-md"
+                class="font-headline text-title-md text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)]">앞선 중등 인강</h2>
+              <p data-design-text-token="body-sm"
+                class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)]">중등부 내신·구문 온라인 강의실
+              </p>
+            </div>
+          </div>
+          <span
+            class="material-symbols-outlined text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] group-hover:translate-x-1 transition-transform duration-[150ms] shrink-0"
+            aria-hidden="true">open_in_new</span>
+        </a>
+
+        <!-- 3. 문법 수업 인강 -->
+        <a href="https://drive.google.com/drive/folders/1gkWZVyE4s2487bThSx_z2CKN--2BfvAy?usp=sharing" target="_blank"
+          rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card"
+          data-component-variant="interactive"
+          class="group bg-[var(--surface-blue)] dark:bg-[var(--dark-surface-container)] border border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] rounded-[16px] p-6 flex items-center justify-between gap-4 hover:border-[color:var(--primary)] dark:hover:border-[color:var(--dark-primary)] hover:bg-[var(--surface-container-low)] dark:hover:bg-[var(--dark-surface-container-high)] transition-colors duration-[150ms]">
+          <div class="flex items-center gap-4">
+            <span
+              class="inline-flex items-center justify-center w-12 h-12 rounded-[16px] bg-[var(--surface-container-lowest)] dark:bg-[var(--dark-surface-container-high)] text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">ondemand_video</span>
+            </span>
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-md"
+                class="font-headline text-title-md text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)]">문법 수업 인강</h2>
+              <p data-design-text-token="body-sm"
+                class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)]">정규 문법 수업 복습 및 보충 강의
+              </p>
+            </div>
+          </div>
+          <span
+            class="material-symbols-outlined text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] group-hover:translate-x-1 transition-transform duration-[150ms] shrink-0"
+            aria-hidden="true">open_in_new</span>
+        </a>
+
+        <!-- 4. 수능 문법 및 어법 -->
+        <a href="https://drive.google.com/drive/folders/1fT4_kRt6bnHZuhxOdslSKsMRS450YekV?usp=sharing" target="_blank"
+          rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card"
+          data-component-variant="interactive"
+          class="group bg-[var(--surface-blue)] dark:bg-[var(--dark-surface-container)] border border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] rounded-[16px] p-6 flex items-center justify-between gap-4 hover:border-[color:var(--primary)] dark:hover:border-[color:var(--dark-primary)] hover:bg-[var(--surface-container-low)] dark:hover:bg-[var(--dark-surface-container-high)] transition-colors duration-[150ms]">
+          <div class="flex items-center gap-4">
+            <span
+              class="inline-flex items-center justify-center w-12 h-12 rounded-[16px] bg-[var(--surface-container-lowest)] dark:bg-[var(--dark-surface-container-high)] text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">fact_check</span>
+            </span>
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-md"
+                class="font-headline text-title-md text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)]">수능 문법 및 어법</h2>
+              <p data-design-text-token="body-sm"
+                class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)]">고등 수능 어법 기출 및 핵심 정리
+              </p>
+            </div>
+          </div>
+          <span
+            class="material-symbols-outlined text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] group-hover:translate-x-1 transition-transform duration-[150ms] shrink-0"
+            aria-hidden="true">open_in_new</span>
+        </a>
+
+        <!-- 5. 앞선 수능 인강 -->
+        <a href="https://drive.google.com/drive/folders/1yd1kdd5DxEwWiS_XGzIQaa11FBfJLQJ_?usp=sharing" target="_blank"
+          rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card"
+          data-component-variant="interactive"
+          class="group bg-[var(--surface-blue)] dark:bg-[var(--dark-surface-container)] border border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] rounded-[16px] p-6 flex items-center justify-between gap-4 hover:border-[color:var(--primary)] dark:hover:border-[color:var(--dark-primary)] hover:bg-[var(--surface-container-low)] dark:hover:bg-[var(--dark-surface-container-high)] transition-colors duration-[150ms]">
+          <div class="flex items-center gap-4">
+            <span
+              class="inline-flex items-center justify-center w-12 h-12 rounded-[16px] bg-[var(--surface-container-lowest)] dark:bg-[var(--dark-surface-container-high)] text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">workspace_premium</span>
+            </span>
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-md"
+                class="font-headline text-title-md text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)]">앞선 수능 인강</h2>
+              <p data-design-text-token="body-sm"
+                class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)]">고등부 수능 실전 독해 온라인 강의
+              </p>
+            </div>
+          </div>
+          <span
+            class="material-symbols-outlined text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] group-hover:translate-x-1 transition-transform duration-[150ms] shrink-0"
+            aria-hidden="true">open_in_new</span>
+        </a>
+
+        <!-- 6. 듣기 자료실 -->
+        <a href="https://drive.google.com/open?id=1wYom3d0Py3Jihd2UdMuhVahm8rECjkkw" target="_blank"
+          rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card"
+          data-component-variant="interactive"
+          class="group bg-[var(--surface-blue)] dark:bg-[var(--dark-surface-container)] border border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] rounded-[16px] p-6 flex items-center justify-between gap-4 hover:border-[color:var(--primary)] dark:hover:border-[color:var(--dark-primary)] hover:bg-[var(--surface-container-low)] dark:hover:bg-[var(--dark-surface-container-high)] transition-colors duration-[150ms]">
+          <div class="flex items-center gap-4">
+            <span
+              class="inline-flex items-center justify-center w-12 h-12 rounded-[16px] bg-[var(--surface-container-lowest)] dark:bg-[var(--dark-surface-container-high)] text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">headphones</span>
+            </span>
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-md"
+                class="font-headline text-title-md text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)]">듣기 자료실</h2>
+              <p data-design-text-token="body-sm"
+                class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)]">영어 듣기 평가 음원 및 스크립트
+                자료</p>
+            </div>
+          </div>
+          <span
+            class="material-symbols-outlined text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] group-hover:translate-x-1 transition-transform duration-[150ms] shrink-0"
+            aria-hidden="true">open_in_new</span>
+        </a>
+
+        <!-- 7. 기타 학습 자료실 -->
+        <a href="https://drive.google.com/open?id=1DGCtxmbytqUYlk8KqTsxMELm2Rkr5Zdf" target="_blank"
+          rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card"
+          data-component-variant="interactive"
+          class="group bg-[var(--surface-blue)] dark:bg-[var(--dark-surface-container)] border border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] rounded-[16px] p-6 flex items-center justify-between gap-4 hover:border-[color:var(--primary)] dark:hover:border-[color:var(--dark-primary)] hover:bg-[var(--surface-container-low)] dark:hover:bg-[var(--dark-surface-container-high)] transition-colors duration-[150ms]">
+          <div class="flex items-center gap-4">
+            <span
+              class="inline-flex items-center justify-center w-12 h-12 rounded-[16px] bg-[var(--surface-container-lowest)] dark:bg-[var(--dark-surface-container-high)] text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">folder_open</span>
+            </span>
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-md"
+                class="font-headline text-title-md text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)]">기타 학습 자료실</h2>
+              <p data-design-text-token="body-sm"
+                class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)]">단어장, 워크시트 및 보충 학습
+                자료</p>
+            </div>
+          </div>
+          <span
+            class="material-symbols-outlined text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] group-hover:translate-x-1 transition-transform duration-[150ms] shrink-0"
+            aria-hidden="true">open_in_new</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Location & Footer -->
+  <footer id="location"
+    class="bg-[var(--surface-container-low)] dark:bg-[var(--dark-surface-container-low)] border-t border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] py-12 transition-colors duration-[150ms]">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-8">
+      <div class="md:col-span-5 flex flex-col gap-4">
+        <div class="flex items-center gap-2">
+          <img src="symbol.png" alt="코어영독 심볼" class="w-9 h-9 object-contain">
+          <span data-design-text-token="title-md"
+            class="font-headline text-title-md text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)]">코어영독 학원</span>
+        </div>
+        <div
+          class="flex flex-col gap-1 text-body-md text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)]">
+          <p class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-body-lg text-[color:var(--primary)] dark:text-[color:var(--dark-primary)]"
+              aria-hidden="true">location_on</span>
+            <span>세종 새롬중앙로 62-15 2층 218호</span>
+          </p>
+          <p class="flex items-center gap-2 font-mono tabular-nums">
+            <span class="material-symbols-outlined text-body-lg text-[color:var(--primary)] dark:text-[color:var(--dark-primary)]"
+              aria-hidden="true">call</span>
+            <span>044-417-6677</span>
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 pt-1">
+          <a href="https://naver.me/GsjYpm7f" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-[var(--surface-container-lowest)] dark:bg-[var(--dark-surface-container)] border border-[color:var(--outline-variant)] dark:border-[color:var(--dark-outline-variant)] text-label-md text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] hover:bg-[var(--secondary-container)] dark:hover:bg-[var(--dark-secondary-container)] transition-colors duration-[150ms]">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">map</span>
+            <span>지도보기 (네이버 지도)</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="md:col-span-7 grid grid-cols-2 gap-10 md:justify-self-end">
+        <div class="flex flex-col gap-2">
+          <h3 data-design-text-token="label-md" class="text-label-md text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)]">학습
+            채널</h3>
+          <a href="library.html" class="text-body-sm text-[color:var(--primary)] dark:text-[color:var(--dark-primary)] font-label">코어영독
+            인강&amp;자료실</a>
+          <a href="youtube.html"
+            class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)] hover:text-[color:var(--primary)] dark:hover:text-[color:var(--dark-primary)]">유튜브
+            자료실</a>
+          <a href="teacher.html"
+            class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)] hover:text-[color:var(--primary)] dark:hover:text-[color:var(--dark-primary)]">선생님
+            자료실</a>
+        </div>
+        <div class="flex flex-col gap-2">
+          <h3 data-design-text-token="label-md" class="text-label-md text-[color:var(--on-surface)] dark:text-[color:var(--dark-on-surface)]">소통
+            &amp; 신청</h3>
+          <a href="https://blog.naver.com/apsunenglish" target="_blank" rel="noopener noreferrer"
+            class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)] hover:text-[color:var(--primary)] dark:hover:text-[color:var(--dark-primary)]">공식블로그</a>
+          <a href="https://www.instagram.com/coreyoungdok" target="_blank" rel="noopener noreferrer"
+            class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)] hover:text-[color:var(--primary)] dark:hover:text-[color:var(--dark-primary)]">인스타그램</a>
+          <a href="https://form.naver.com/response/yrvsB6ebU19z7e8Lw2xhbA" target="_blank" rel="noopener noreferrer"
+            class="text-body-sm text-[color:var(--on-surface-variant)] dark:text-[color:var(--dark-on-surface-variant)] hover:text-[color:var(--primary)] dark:hover:text-[color:var(--dark-primary)]">테스트&amp;상담신청</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.hasAttribute('hidden');
+        if (isHidden) {
+          mobileMenu.removeAttribute('hidden');
+          menuBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileMenu.setAttribute('hidden', '');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    const themeToggle = document.getElementById('theme-toggle');
+    const optLight = document.getElementById('theme-opt-light');
+    const optDark = document.getElementById('theme-opt-dark');
+
+    syncThemeUI(localStorage.getItem('coreyoungdok-theme') === 'dark');
+
+    function syncThemeUI(isDark) {
+      document.documentElement.classList.toggle('dark', isDark);
+      if (themeToggle) themeToggle.setAttribute('aria-checked', String(isDark));
+      if (optLight && optDark) {
+        if (isDark) {
+          optLight.className = 'inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-label-md text-[color:var(--dark-on-surface-variant)] transition-all duration-[150ms]';
+          optDark.className = 'inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-label-md bg-[var(--dark-primary)] text-[color:var(--dark-on-primary)] shadow-sm transition-all duration-[150ms]';
+        } else {
+          optLight.className = 'inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-label-md bg-[var(--primary)] text-[color:var(--on-primary)] shadow-sm transition-all duration-[150ms]';
+          optDark.className = 'inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-label-md text-[color:var(--on-surface-variant)] transition-all duration-[150ms]';
+        }
+      }
+    }
+
+    if (themeToggle) {
+      themeToggle.addEventListener('click', () => {
+        const isDark = !document.documentElement.classList.contains('dark');
+        localStorage.setItem('coreyoungdok-theme', isDark ? 'dark' : 'light');
+        syncThemeUI(isDark);
+      });
+    }
+  </script>
+
+</body>
+
+</html>

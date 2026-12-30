@@ -1,0 +1,141 @@
+:root {
+  --primary: #1E3A5F;
+  --on-primary: #FFFFFF;
+  --primary-container: #2D486D;
+  --on-primary-container: #D5E3FF;
+  --secondary-container: #EBF1FF;
+  --on-secondary-container: #1E3A5F;
+  --tertiary: #DAA822;
+  --on-tertiary: #1A1B23;
+  --tertiary-container: #FFEFD3;
+  --surface: #FFFFFF;
+  --surface-container-lowest: #FFFFFF;
+  --surface-container-low: #F4F6FA;
+  --surface-container-high: #E2E7F0;
+  --on-surface: #1A1C1E;
+  --on-surface-variant: #43474E;
+  --surface-blue: #EEF3FB;
+  --outline-variant: #C4C6CF;
+  --inverse-primary: #F4BF3A;
+  --dark-primary: #9EB7DE;
+  --dark-on-primary: #1A2940;
+  --dark-primary-container: #2D3C50;
+  --dark-on-primary-container: #D5E3FF;
+  --dark-secondary-container: #34363C;
+  --dark-on-secondary-container: #E0E2E8;
+  --dark-tertiary: #DEB54B;
+  --dark-on-tertiary: #291E00;
+  --dark-surface: #242424;
+  --dark-surface-container-low: #2A2A2A;
+  --dark-surface-container: #2E2E2E;
+  --dark-surface-container-high: #363636;
+  --dark-on-surface: #E4E4E7;
+  --dark-on-surface-variant: #B4B6BE;
+  --dark-outline-variant: #404044;
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.font-display,
+.font-headline,
+.font-title,
+.font-body,
+.font-label {
+  font-family: "IBM Plex Sans KR", sans-serif;
+}
+
+html .font-mono {
+  font-family: "IBM Plex Sans KR", monospace;
+}
+
+.text-display-lg-mobile {
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+}
+
+.text-headline-lg {
+  font-size: 32px;
+  line-height: 42px;
+  letter-spacing: -0.3px;
+  font-weight: 700;
+}
+
+.text-headline-md {
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  font-weight: 700;
+}
+
+.text-headline-sm {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: -0.1px;
+  font-weight: 600;
+}
+
+.text-title-md {
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+}
+
+.text-body-lg {
+  font-size: 17px;
+  line-height: 28px;
+}
+
+.text-body-md {
+  font-size: 15px;
+  line-height: 24px;
+}
+
+.text-body-sm {
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.text-label-lg {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+}
+
+.text-label-md {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  font-weight: 600;
+}
+
+.text-label-sm {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.4px;
+  font-weight: 600;
+}
+
+.text-mono-md {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+}
